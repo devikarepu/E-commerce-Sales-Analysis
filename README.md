@@ -45,7 +45,10 @@ The dataset contains ecommerce transaction data including:
 - Revealed region-wise sales contribution patterns.
 - Enabled management to track profitability and sales trends efficiently.
 - Improved visibility into customer and product performance.
-- Dashboard Screenshot
+
+ Dashboard Screenshot
+-
+<img width="1290" height="712" alt="Screenshot 2025-12-13 065650" src="https://github.com/user-attachments/assets/50130271-05b7-4634-8013-fde5cc6d6983" />
 
 **Business Impact**
 
